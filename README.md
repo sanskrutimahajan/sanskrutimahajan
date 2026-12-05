@@ -35,29 +35,23 @@ Previously at **Tredence** (1st place, Intern Capstone Competition), **StageZero
 
 ## Experience
 
-<table width="100%">
-<tr>
-<td><b>Data &amp; AI Engineer Intern · Tredence</b><br><sub>San Jose, CA, United States</sub></td>
-<td align="right" nowrap><b>Jun 2026 – Aug 2026</b></td>
-</tr>
-<tr>
-<td colspan="2"><b>1st place, Intern Capstone Competition.</b> Led a 5-person team building a predictive-maintenance agent: an XGBoost model with SHAP explainability, exposed through an MCP server to an LLM agent.</td>
-</tr>
-<tr>
-<td><b>AI Full Stack Developer Intern · StageZero Health</b><br><sub>Early-stage startup · MIT, Cambridge, MA, United States</sub></td>
-<td align="right" nowrap><b>Sep 2025 – Dec 2025</b></td>
-</tr>
-<tr>
-<td colspan="2">Cancer risk-assessment app (Gail, BOADICEA), a conversational AI assistant on GCP, and HIPAA-aligned backend services. Cut cached response latency by ~96%.</td>
-</tr>
-<tr>
-<td><b>Data Engineer Intern · Nihilent</b><br><sub>India</sub></td>
-<td align="right" nowrap><b>May 2025 – Aug 2025</b></td>
-</tr>
-<tr>
-<td colspan="2">SAP-to-Snowflake pipelines processing ~10M records/day with AWS Glue and Airflow. CloudWatch monitoring saved ~30 hours/month of triage.</td>
-</tr>
-</table>
+<img align="right" src="assets/dates/tredence.svg" alt="Jun 2026 – Aug 2026"> **Data &amp; AI Engineer Intern** · Tredence · *San Jose, CA, United States*
+
+- **1st place, Intern Capstone Competition**, presented to North America leadership
+- Led a 5-person team building a predictive-maintenance agent: XGBoost with SHAP explainability, served to an LLM agent through an MCP server
+- Rationalized 60+ customer KPIs and drove source-to-target mapping for a global apparel retailer's analytics platform
+
+<img align="right" src="assets/dates/stagezero.svg" alt="Sep 2025 – Dec 2025"> **AI Full Stack Developer Intern** · StageZero Health · *MIT, Cambridge, MA, United States*
+
+- Early-stage health-tech startup: built a cancer risk-assessment app implementing the Gail and BOADICEA models with USPSTF screening rules
+- Owned a patient-facing conversational AI assistant built with Genkit on GCP
+- Built HIPAA-aligned backend services for PHI; caching cut response latency ~96% (5s to under 200ms)
+
+<img align="right" src="assets/dates/nihilent.svg" alt="May 2025 – Aug 2025"> **Data Engineer Intern** · Nihilent · *India*
+
+- Built SAP ingestion into an S3 data lake processing ~10M records/day with AWS Glue (PySpark)
+- Automated Snowflake ELT with Airflow into a star-schema warehouse powering Qlik and SageMaker
+- Secured pipelines with IAM, Secrets Manager and VPC endpoints; CloudWatch monitoring saved ~30 hours/month
 
 ## Tech stack
 
