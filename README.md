@@ -14,25 +14,6 @@ Previously at **Tredence** (1st place, Intern Capstone Competition), **StageZero
 
 ---
 
-## What I work on
-
-- **AI & agentic systems:** LLM agents with tool calling and MCP servers, multi-agent orchestration (LangGraph, CrewAI), and RAG / Graph-RAG grounded in cited evidence
-- **Machine learning:** predictive modeling with XGBoost and scikit-learn, explainability with SHAP, and time-based validation
-- **Data engineering:** ELT with AWS Glue (PySpark), Airflow and Snowflake, star-schema warehouses, and S3 data lakes
-- **Cloud & DevOps:** Terraform, Packer, GitHub Actions, and AWS (EC2, RDS, S3, Lambda, KMS, IAM), with CloudWatch observability
-- **Healthcare & compliance:** HIPAA-aligned PHI handling, FHIR-aligned data, and clinical risk models
-
-## Domains
-
-| Domain | Where I've worked on it |
-|---|---|
-| **Healthcare** | Cancer risk models and HIPAA-aligned PHI services (StageZero Health), prior-authorization workflows, clinical document OCR, rare-disease diagnosis ranking |
-| **Retail & customer analytics** | Customer KPI rationalization and source-to-target mapping for a global apparel retailer's analytics platform (Tredence) |
-| **Financial services & risk** | Graph-RAG copilot for anti-money-laundering investigations, sanctions screening, and evidence-grounded case review |
-| **Quant & fintech** | A growing focus: time-series modeling, ML for signals and risk, and the reliable data pipelines that trading and research depend on |
-| **Manufacturing & IoT** | Predictive-maintenance agent with explainable ML and LLM-driven recommendations (Tredence, 1st place capstone) |
-| **Enterprise data** | SAP-to-Snowflake ELT, data lakes and star-schema warehouses feeding BI and ML (Nihilent) |
-
 ## Experience
 
 <img align="right" src="assets/dates/tredence.svg" alt="Jun 2026 – Aug 2026"> **Data &amp; AI Engineer Intern** · Tredence · *San Jose, CA, United States*
@@ -53,6 +34,24 @@ Previously at **Tredence** (1st place, Intern Capstone Competition), **StageZero
 - Automated Snowflake ELT with Airflow into a star-schema warehouse powering Qlik and SageMaker
 - Secured pipelines with IAM, Secrets Manager and VPC endpoints; CloudWatch monitoring saved ~30 hours/month
 
+## What I work on
+
+- **AI & agentic systems:** LLM agents with tool calling and MCP servers, multi-agent orchestration (LangGraph, CrewAI), and RAG / Graph-RAG grounded in cited evidence
+- **Machine learning:** predictive modeling with XGBoost and scikit-learn, explainability with SHAP, and time-based validation
+- **Data engineering:** ELT with AWS Glue (PySpark), Airflow and Snowflake, star-schema warehouses, and S3 data lakes
+- **Cloud & DevOps:** Terraform, Packer, GitHub Actions, and AWS (EC2, RDS, S3, Lambda, KMS, IAM), with CloudWatch observability
+- **Healthcare & compliance:** HIPAA-aligned PHI handling, FHIR-aligned data, and clinical risk models
+
+## Education
+
+<img align="right" src="assets/dates/northeastern.svg" alt="2024 – 2026"> **Northeastern University** · *Boston, MA, United States*
+
+- Master of Science (M.S.) in Information Systems
+
+<img align="right" src="assets/dates/vjti.svg" alt="2020 – 2024"> **Veermata Jijabai Technological Institute (VJTI)** · *Mumbai, India*
+
+- Bachelor of Technology (B.Tech) in Computer Engineering
+
 ## Tech stack
 
 | Area | Tools |
@@ -64,15 +63,13 @@ Previously at **Tredence** (1st place, Intern Capstone Competition), **StageZero
 | Cloud & DevOps | AWS, GCP, Azure, Terraform, Packer, Docker, Kubernetes, GitHub Actions |
 | Databases | PostgreSQL, Neo4j, Qdrant, Firestore, SQL Server |
 
-## Education
+## Domains
 
-<table width="100%">
-<tr>
-<td><b>Northeastern University</b><br><sub>Master of Science (M.S.) in Information Systems · Boston, MA, United States</sub></td>
-<td align="right" nowrap><b>2024 – 2026</b></td>
-</tr>
-<tr>
-<td><b>Veermata Jijabai Technological Institute (VJTI)</b><br><sub>Bachelor of Technology (B.Tech) in Computer Engineering · Mumbai, India</sub></td>
-<td align="right" nowrap><b>2020 – 2024</b></td>
-</tr>
-</table>
+| Domain | Where I've worked on it |
+|---|---|
+| **Healthcare** | Cancer risk models and HIPAA-aligned PHI services (StageZero Health), prior-authorization workflows, clinical document OCR, rare-disease diagnosis ranking |
+| **Retail & customer analytics** | Customer KPI rationalization and source-to-target mapping for a global apparel retailer's analytics platform (Tredence) |
+| **Financial services & risk** | Graph-RAG copilot for anti-money-laundering investigations, sanctions screening, and evidence-grounded case review |
+| **Quant & fintech** | A growing focus: time-series modeling, ML for signals and risk, and the reliable data pipelines that trading and research depend on |
+| **Manufacturing & IoT** | Predictive-maintenance agent with explainable ML and LLM-driven recommendations (Tredence, 1st place capstone) |
+| **Enterprise data** | SAP-to-Snowflake ELT, data lakes and star-schema warehouses feeding BI and ML (Nihilent) |
