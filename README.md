@@ -16,19 +16,19 @@ Previously at **Tredence** (1st place, Intern Capstone Competition), **StageZero
 
 ## Experience
 
-<img align="right" src="assets/dates/tredence.svg" alt="Jun 2026 – Aug 2026"> **Data &amp; AI Engineer Intern** · Tredence · *San Jose, CA, United States*
+<img align="right" src="assets/dates/tredence.svg" alt="Jun 2026 – Aug 2026"> **Data &amp; AI Engineer Intern** | Tredence | San Jose, CA, United States
 
 - **1st place, Intern Capstone Competition**, presented to North America leadership
 - Led a 5-person team building a predictive-maintenance agent: XGBoost with SHAP explainability, served to an LLM agent through an MCP server
 - Rationalized 60+ customer KPIs and drove source-to-target mapping for a global apparel retailer's analytics platform
 
-<img align="right" src="assets/dates/stagezero.svg" alt="Sep 2025 – Dec 2025"> **AI Full Stack Developer Intern** · StageZero Health · *MIT, Cambridge, MA, United States*
+<img align="right" src="assets/dates/stagezero.svg" alt="Sep 2025 – Dec 2025"> **AI Full Stack Developer Intern** | StageZero Health | MIT, Cambridge, MA, United States
 
 - Early-stage health-tech startup: built a cancer risk-assessment app implementing the Gail and BOADICEA models with USPSTF screening rules
 - Owned a patient-facing conversational AI assistant built with Genkit on GCP
 - Built HIPAA-aligned backend services for PHI; caching cut response latency ~96% (5s to under 200ms)
 
-<img align="right" src="assets/dates/nihilent.svg" alt="May 2025 – Aug 2025"> **Data Engineer Intern** · Nihilent · *India*
+<img align="right" src="assets/dates/nihilent.svg" alt="May 2025 – Aug 2025"> **Data Engineer Intern** | Nihilent | India
 
 - Built SAP ingestion into an S3 data lake processing ~10M records/day with AWS Glue (PySpark)
 - Automated Snowflake ELT with Airflow into a star-schema warehouse powering Qlik and SageMaker
@@ -44,11 +44,11 @@ Previously at **Tredence** (1st place, Intern Capstone Competition), **StageZero
 
 ## Education
 
-<img align="right" src="assets/dates/northeastern.svg" alt="2024 – 2026"> **Northeastern University** · *Boston, MA, United States*
+<img align="right" src="assets/dates/northeastern.svg" alt="2024 – 2026"> **Northeastern University** | Boston, MA, United States
 
 - Master of Science (M.S.) in Information Systems
 
-<img align="right" src="assets/dates/vjti.svg" alt="2020 – 2024"> **Veermata Jijabai Technological Institute (VJTI)** · *Mumbai, India*
+<img align="right" src="assets/dates/vjti.svg" alt="2020 – 2024"> **Veermata Jijabai Technological Institute (VJTI)** | Mumbai, India
 
 - Bachelor of Technology (B.Tech) in Computer Engineering
 
