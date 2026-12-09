@@ -80,8 +80,14 @@ Bachelor of Technology (B.Tech) in Computer Engineering
 <img align="right" height="20" src="assets/dates/udemy.svg" alt="Jun 2026"> **LLM Engineering: Master AI, Large Language Models &amp; Agents**<br>
 Udemy
 
+<img align="right" height="20" src="assets/dates/anthropic.svg" alt="May 2026"> **Claude Code 101**<br>
+Anthropic
+
 <img align="right" height="20" src="assets/dates/snowflake.svg" alt="Aug 2025"> **Ascent: Snowflake Platform Training**<br>
 Snowflake
+
+**Databricks Fundamentals**<br>
+Databricks
 
 <br>
 
