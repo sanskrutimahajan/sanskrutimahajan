@@ -87,7 +87,7 @@ Snowflake
 
 <img src="assets/headers/tech-stack.svg" alt="Tech stack" width="100%">
 
-<img src="assets/tech-stack.svg" alt="Tech stack. Built with: Python, SQL, TypeScript, JavaScript, Bash; LangGraph, MCP, RAG / Graph-RAG, Genkit, CrewAI, Gemini, Llama, Ollama, Hugging Face; scikit-learn, XGBoost, SHAP, pandas, Polars; Snowflake, AWS Glue (PySpark), BigQuery, Medallion architecture; AWS, GCP, Terraform, Packer, Docker, GitHub Actions; PostgreSQL, Neo4j, Qdrant, Firestore, DynamoDB; FastAPI, Streamlit, Next.js, React, Power Platform. Also familiar with: Java, Go, LangChain, vLLM, FAISS, PyTorch, TensorFlow, Airflow, Databricks, Kafka, MLflow, Azure, Kubernetes, SQL Server." width="100%">
+<img src="assets/tech-stack.svg" alt="Tech stack. Languages: Python, SQL, TypeScript, JavaScript, Bash, Java, Go. AI and LLMs: LangGraph, MCP, RAG / Graph-RAG, Genkit, CrewAI, Gemini, Llama, Ollama, Hugging Face, LangChain, vLLM, FAISS. Machine learning: scikit-learn, XGBoost, SHAP, pandas, Polars, PyTorch, TensorFlow. Data engineering: Snowflake, AWS Glue (PySpark), BigQuery, Medallion architecture, Airflow, Databricks, Kafka, MLflow. Cloud and DevOps: AWS, GCP, Terraform, Packer, Docker, GitHub Actions, Azure, Kubernetes. Databases: PostgreSQL, Neo4j, Qdrant, Firestore, DynamoDB, SQL Server. Apps and APIs: FastAPI, Streamlit, Next.js, React. Low-code / no-code: Power Apps, Power Automate, Dataverse." width="100%">
 
 <br>
 
