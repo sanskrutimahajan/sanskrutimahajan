@@ -13,28 +13,28 @@
 
 <img src="assets/headers/experience.svg" alt="Experience" width="100%">
 
-<img align="right" src="assets/dates/tredence.svg" alt="Jun 2026 – Aug 2026"> **Data &amp; AI Engineer Intern** | Tredence | San Jose, CA, United States<br>
-<em>Data science and AI consulting · Python · XGBoost · SHAP · MCP · Llama 3.3 · Streamlit · BigQuery</em>
+<img align="right" height="20" src="assets/dates/tredence.svg" alt="Jun 2026 – Aug 2026"> **Data &amp; AI Engineer Intern** | Tredence | San Jose, CA<br>
+<em>AI consulting · Python · XGBoost · SHAP · MCP · Llama 3.3 · Streamlit · BigQuery</em>
 
 - **1st place, Intern Capstone Competition:** proposed and led a 5-person team building a predictive-maintenance agent, presented to Tredence North America leadership
 - Trained XGBoost on 818K machine-hours with a time-based split (PR-AUC 0.70) and ran four leakage checks before reporting; served SHAP risk scores to Llama 3.3 70B through an MCP server, passing 17/17 agent QA scenarios
 - Classified 160+ attributes across 13 Customer 360 views as Gold KPIs or pass-through fields for a global apparel retailer's GCP migration, and mapped each KPI to its storage grain
 
-<img align="right" src="assets/dates/stagezero.svg" alt="Sep 2025 – Dec 2025"> **AI Full Stack Developer Intern** | StageZero Health | MIT, Cambridge, MA, United States<br>
-<em>Early-stage cancer-detection startup · TypeScript · Next.js · Genkit · Gemini 2.0 Flash · Firestore · Cloud Run</em>
+<img align="right" height="20" src="assets/dates/stagezero.svg" alt="Sep 2025 – Dec 2025"> **AI Full Stack Developer Intern** | StageZero Health | MIT, Cambridge, MA<br>
+<em>Healthtech startup · TypeScript · Next.js · Genkit · Gemini 2.0 Flash · Firestore · Cloud Run</em>
 
 - Owned a patient-facing LLM assistant that explains Gail and BOADICEA breast and ovarian cancer risk scores and USPSTF screening guidance in plain language, with guardrails that block diagnosis and treatment advice
 - Implemented the Gail risk model from its published formula and SAS reference files, and turned 142 USPSTF recommendations into filters that return the 3–6 that apply to each patient
 - Cut screening-recommendation load time from ~5 s to ~200 ms by precomputing LLM-simplified guidance in Firestore
 
-<img align="right" src="assets/dates/nihilent.svg" alt="May 2025 – Aug 2025"> **Data Engineer Intern** | Nihilent | India<br>
-<em>SAP-to-Snowflake pipeline on AWS · Python · Snowflake · AWS Glue (PySpark) · S3 · EC2 · Secrets Manager</em>
+<img align="right" height="20" src="assets/dates/nihilent.svg" alt="May 2025 – Aug 2025"> **Data Engineer Intern** | Nihilent | India<br>
+<em>SAP-to-Snowflake on AWS · Python · AWS Glue (PySpark) · S3 · EC2 · Secrets Manager</em>
 
 - Wrote the Snowflake MERGE stored procedure, keyed on 7 SAP fields, that upserts SAP customer open items from the ODS layer into a full-load table
 - Built Python extraction for SAP tables with pyrfc and pandas on EC2, uploading cleaned files to S3 with boto3 and Secrets Manager credentials
 - Supported AWS Glue (PySpark) jobs that validate and deduplicate raw SAP data before COPY INTO loads to Snowflake for Qlik dashboards and SageMaker models
 
-<img align="right" src="assets/dates/techbulls.svg" alt="Nov 2023 – Jan 2024"> **Software Engineer Intern** | TechBulls | India<br>
+<img align="right" height="20" src="assets/dates/techbulls.svg" alt="Nov 2023 – Jan 2024"> **Software Engineer Intern** | TechBulls | India<br>
 <em>Fintech and payments · JavaScript · Shopify APIs · payment gateway SDKs</em>
 
 - Built a Shopify app that turns checkout orders into payment-gateway orders, mapping IDs with UUIDs and completing payment through redirect or integrated SDK flows
@@ -67,20 +67,20 @@
 
 <img src="assets/headers/education.svg" alt="Education" width="100%">
 
-<img align="right" src="assets/dates/northeastern.svg" alt="2024 – Dec 2026"> **Northeastern University** | Boston, MA, United States<br>
+<img align="right" height="20" src="assets/dates/northeastern.svg" alt="2024 – Dec 2026"> **Northeastern University** | Boston, MA<br>
 Master of Science (M.S.) in Information Systems
 
-<img align="right" src="assets/dates/vjti.svg" alt="2020 – 2024"> **Veermata Jijabai Technological Institute (VJTI)** | Mumbai, India<br>
+<img align="right" height="20" src="assets/dates/vjti.svg" alt="2020 – 2024"> **Veermata Jijabai Technological Institute (VJTI)** | Mumbai, India<br>
 Bachelor of Technology (B.Tech) in Computer Engineering
 
 <br>
 
 <img src="assets/headers/certifications.svg" alt="Certifications" width="100%">
 
-<img align="right" src="assets/dates/udemy.svg" alt="Jun 2026"> **LLM Engineering: Master AI, Large Language Models &amp; Agents**<br>
+<img align="right" height="20" src="assets/dates/udemy.svg" alt="Jun 2026"> **LLM Engineering: Master AI, Large Language Models &amp; Agents**<br>
 Udemy
 
-<img align="right" src="assets/dates/snowflake.svg" alt="Aug 2025"> **Ascent: Snowflake Platform Training**<br>
+<img align="right" height="20" src="assets/dates/snowflake.svg" alt="Aug 2025"> **Ascent: Snowflake Platform Training**<br>
 Snowflake
 
 <br>
