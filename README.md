@@ -1,50 +1,74 @@
 <p align="center"><img src="assets/banner.svg" alt="Sanskruti Mahajan, AI &amp; Data Engineer" width="100%"></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sanskrutimahajan/"><img src="https://img.shields.io/badge/LinkedIn-sanskrutimahajan-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:mahajansanskruti15@gmail.com"><img src="https://img.shields.io/badge/Email-mahajansanskruti15%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open%20to-full--time%20roles-2EA44F?style=flat-square" alt="Open to full-time roles">
+  <a href="https://www.linkedin.com/in/sanskrutimahajan/"><img src="assets/contact/linkedin.svg" alt="LinkedIn: in/sanskrutimahajan" height="32"></a>&nbsp;
+  <a href="mailto:mahajansanskruti15@gmail.com"><img src="assets/contact/email.svg" alt="Email: mahajansanskruti15@gmail.com" height="32"></a>&nbsp;
+  <img src="assets/contact/status.svg" alt="Open to full-time roles in AI/ML, data and cloud" height="32">
 </p>
 
----
+<p align="center"><img src="assets/stats.svg" alt="Highlights: 1st place intern capstone (Tredence); screening page load 5s to 200ms (StageZero Health); 134/134 SAR claims cite evidence (AML Investigation Copilot); 17/17 agent QA scenarios passed" width="100%"></p>
 
-I'm an **AI & Data Engineer** who builds production AI systems and the data and cloud infrastructure underneath them: LLM agents and retrieval (RAG, Graph-RAG, MCP), pipelines processing millions of records a day, and secure infrastructure on AWS and GCP. Much of my work is in **healthcare and retail**, where systems must be accurate, explainable, and trusted by the people who act on them.
+<p align="center"><img src="assets/how-i-build.svg" alt="How I build: complex data, then validated models and rules, then an explained recommendation, and a human decides. Healthcare: cancer risk scores to screening guidance. Manufacturing: failure risk to maintenance action. Financial crime: alert to cited SAR draft." width="100%"></p>
 
-Previously at **Tredence** (1st place, Intern Capstone Competition), **StageZero Health (MIT)**, and **Nihilent**. Open to full-time roles in AI/ML, data, and cloud engineering, and available immediately.
+<br>
 
----
+<img src="assets/headers/experience.svg" alt="Experience" width="100%">
 
-## Experience
+<img align="right" src="assets/dates/tredence.svg" alt="Jun 2026 – Aug 2026"> **Data &amp; AI Engineer Intern** | Tredence | San Jose, CA, United States<br>
+<em>Data science and AI consulting · Python · XGBoost · SHAP · MCP · Llama 3.3 · Streamlit · BigQuery</em>
 
-<img align="right" src="assets/dates/tredence.svg" alt="Jun 2026 – Aug 2026"> **Data &amp; AI Engineer Intern** | Tredence | San Jose, CA, United States
+- **1st place, Intern Capstone Competition:** proposed and led a 5-person team building a predictive-maintenance agent, presented to Tredence North America leadership
+- Trained XGBoost on 818K machine-hours with a time-based split (PR-AUC 0.70) and ran four leakage checks before reporting; served SHAP risk scores to Llama 3.3 70B through an MCP server, passing 17/17 agent QA scenarios
+- Classified 160+ attributes across 13 Customer 360 views as Gold KPIs or pass-through fields for a global apparel retailer's GCP migration, and mapped each KPI to its storage grain
 
-- **1st place, Intern Capstone Competition**, presented to North America leadership
-- Led a 5-person team building a predictive-maintenance agent: XGBoost with SHAP explainability, served to an LLM agent through an MCP server
-- Rationalized 60+ customer KPIs and drove source-to-target mapping for a global apparel retailer's analytics platform
+<img align="right" src="assets/dates/stagezero.svg" alt="Sep 2025 – Dec 2025"> **AI Full Stack Developer Intern** | StageZero Health | MIT, Cambridge, MA, United States<br>
+<em>Early-stage cancer-detection startup · TypeScript · Next.js · Genkit · Gemini 2.0 Flash · Firestore · Cloud Run</em>
 
-<img align="right" src="assets/dates/stagezero.svg" alt="Sep 2025 – Dec 2025"> **AI Full Stack Developer Intern** | StageZero Health | MIT, Cambridge, MA, United States
+- Owned a patient-facing LLM assistant that explains Gail and BOADICEA breast and ovarian cancer risk scores and USPSTF screening guidance in plain language, with guardrails that block diagnosis and treatment advice
+- Implemented the Gail risk model from its published formula and SAS reference files, and turned 142 USPSTF recommendations into filters that return the 3–6 that apply to each patient
+- Cut screening-recommendation load time from ~5 s to ~200 ms by precomputing LLM-simplified guidance in Firestore
 
-- Early-stage health-tech startup: built a cancer risk-assessment app implementing the Gail and BOADICEA models with USPSTF screening rules
-- Owned a patient-facing conversational AI assistant built with Genkit on GCP
-- Built HIPAA-aligned backend services for PHI; caching cut response latency ~96% (5s to under 200ms)
+<img align="right" src="assets/dates/nihilent.svg" alt="May 2025 – Aug 2025"> **Data Engineer Intern** | Nihilent | India<br>
+<em>SAP-to-Snowflake pipeline on AWS · Python · Snowflake · AWS Glue (PySpark) · S3 · EC2 · Secrets Manager</em>
 
-<img align="right" src="assets/dates/nihilent.svg" alt="May 2025 – Aug 2025"> **Data Engineer Intern** | Nihilent | India
+- Wrote the Snowflake MERGE stored procedure, keyed on 7 SAP fields, that upserts SAP customer open items from the ODS layer into a full-load table
+- Built Python extraction for SAP tables with pyrfc and pandas on EC2, uploading cleaned files to S3 with boto3 and Secrets Manager credentials
+- Supported AWS Glue (PySpark) jobs that validate and deduplicate raw SAP data before COPY INTO loads to Snowflake for Qlik dashboards and SageMaker models
 
-- Built SAP ingestion into an S3 data lake processing ~10M records/day with AWS Glue (PySpark)
-- Automated Snowflake ELT with Airflow into a star-schema warehouse powering Qlik and SageMaker
-- Secured pipelines with IAM, Secrets Manager and VPC endpoints; CloudWatch monitoring saved ~30 hours/month
+<img align="right" src="assets/dates/techbulls.svg" alt="Nov 2023 – Jan 2024"> **Software Engineer Intern** | TechBulls | India<br>
+<em>Fintech and payments · JavaScript · Shopify APIs · payment gateway SDKs</em>
 
-## What I work on
+- Built a Shopify app that turns checkout orders into payment-gateway orders, mapping IDs with UUIDs and completing payment through redirect or integrated SDK flows
+- Wrote JavaScript SDKs that automated merchant onboarding for payment aggregators under RBI rules
 
-- **AI & agentic systems:** LLM agents with tool calling and MCP servers, multi-agent orchestration (LangGraph, CrewAI), and RAG / Graph-RAG grounded in cited evidence
-- **Machine learning:** predictive modeling with XGBoost and scikit-learn, explainability with SHAP, and time-based validation
-- **Data engineering:** ELT with AWS Glue (PySpark), Airflow and Snowflake, star-schema warehouses, and S3 data lakes
-- **Cloud & DevOps:** Terraform, Packer, GitHub Actions, and AWS (EC2, RDS, S3, Lambda, KMS, IAM), with CloudWatch observability
-- **Healthcare & compliance:** HIPAA-aligned PHI handling, FHIR-aligned data, and clinical risk models
+<br>
 
-## Education
+<img src="assets/headers/selected-work.svg" alt="Selected work" width="100%">
 
-<img align="right" src="assets/dates/northeastern.svg" alt="2024 – 2026"> **Northeastern University** | Boston, MA, United States
+<p>
+  <a href="https://github.com/sanskrutimahajan/AML-Investigation-Copilot"><img src="assets/cards/aml.svg" alt="AML Investigation Copilot: Graph-RAG from monitoring alert to a cited SAR draft; 134/134 claims cite graph evidence" width="49%"></a>
+  <a href="https://github.com/sanskrutimahajan/cloud-native-aws"><img src="assets/cards/cloud.svg" alt="Cloud-Native AWS: auto-scaling FastAPI service across 3 availability zones, all infrastructure in Terraform" width="49%"></a>
+</p>
+<p>
+  <a href="https://github.com/sanskrutimahajan/prior-authorization-decision-support"><img src="assets/cards/prior-auth.svg" alt="Prior-Authorization Decision Support: checks requests against payer criteria and flags documentation gaps for a reviewer" width="49%"></a>
+  <a href="https://github.com/sanskrutimahajan/GenAI-Cost-Optimizer"><img src="assets/cards/cost.svg" alt="GenAI Cost Optimizer: routes each LLM request to the most cost-efficient model" width="49%"></a>
+</p>
+
+<br>
+
+<img src="assets/headers/what-i-work-on.svg" alt="What I work on" width="100%">
+
+- **AI & agentic systems:** LLM agents with tool calling and MCP servers, orchestration with LangGraph and CrewAI, RAG and Graph-RAG where every answer cites its evidence, and guardrails that refuse when data is missing
+- **Machine learning:** XGBoost and scikit-learn models, SHAP explanations, time-based validation, and leakage checks before any number is reported
+- **Data engineering:** Snowflake (MERGE, COPY INTO, stored procedures), AWS Glue (PySpark), BigQuery with Medallion layers, KPI definition and source-to-target mapping
+- **Cloud & DevOps:** Terraform, Packer and GitHub Actions on AWS (EC2 Auto Scaling, RDS, S3, Lambda, KMS) and GCP, with CloudWatch observability
+- **Healthcare & compliance:** cancer risk models (Gail, BOADICEA), USPSTF and NCCN screening logic, HIPAA-protected patient data, and FHIR-aligned workflows
+
+<br>
+
+<img src="assets/headers/education.svg" alt="Education and certifications" width="100%">
+
+<img align="right" src="assets/dates/northeastern.svg" alt="2024 – Dec 2026"> **Northeastern University** | Boston, MA, United States
 
 - Master of Science (M.S.) in Information Systems
 
@@ -52,24 +76,18 @@ Previously at **Tredence** (1st place, Intern Capstone Competition), **StageZero
 
 - Bachelor of Technology (B.Tech) in Computer Engineering
 
-## Tech stack
+<img align="right" src="assets/dates/udemy.svg" alt="Jun 2026"> **LLM Engineering: Master AI, Large Language Models & Agents** | Udemy
 
-| Area | Tools |
-|---|---|
-| Languages | Python, SQL, TypeScript, JavaScript, Java, Bash |
-| AI & LLMs | LangChain, LangGraph, CrewAI, MCP, RAG, vLLM, FAISS, Hugging Face, Genkit |
-| Machine learning | PyTorch, TensorFlow, scikit-learn, XGBoost, SHAP, Pandas |
-| Data engineering | Snowflake, Databricks, PySpark, Airflow, AWS Glue |
-| Cloud & DevOps | AWS, GCP, Azure, Terraform, Packer, Docker, Kubernetes, GitHub Actions |
-| Databases | PostgreSQL, Neo4j, Qdrant, Firestore, SQL Server |
+<img align="right" src="assets/dates/snowflake.svg" alt="Aug 2025"> **Ascent: Snowflake Platform Training** | Snowflake
 
-## Domains
+<br>
 
-| Domain | Where I've worked on it |
-|---|---|
-| **Healthcare** | Cancer risk models and HIPAA-aligned PHI services (StageZero Health), prior-authorization workflows, clinical document OCR, rare-disease diagnosis ranking |
-| **Retail & customer analytics** | Customer KPI rationalization and source-to-target mapping for a global apparel retailer's analytics platform (Tredence) |
-| **Financial services & risk** | Graph-RAG copilot for anti-money-laundering investigations, sanctions screening, and evidence-grounded case review |
-| **Quant & fintech** | A growing focus: time-series modeling, ML for signals and risk, and the reliable data pipelines that trading and research depend on |
-| **Manufacturing & IoT** | Predictive-maintenance agent with explainable ML and LLM-driven recommendations (Tredence, 1st place capstone) |
-| **Enterprise data** | SAP-to-Snowflake ELT, data lakes and star-schema warehouses feeding BI and ML (Nihilent) |
+<img src="assets/headers/tech-stack.svg" alt="Tech stack" width="100%">
+
+<img src="assets/tech-stack.svg" alt="Tech stack. Built with: Python, SQL, TypeScript, JavaScript, Bash; LangGraph, MCP, RAG / Graph-RAG, Genkit, CrewAI, Gemini, Llama, Ollama, Hugging Face; scikit-learn, XGBoost, SHAP, pandas, Polars; Snowflake, AWS Glue (PySpark), BigQuery, Medallion architecture; AWS, GCP, Terraform, Packer, Docker, GitHub Actions; PostgreSQL, Neo4j, Qdrant, Firestore, DynamoDB; FastAPI, Streamlit, Next.js, React, Power Platform. Also familiar with: Java, Go, LangChain, vLLM, FAISS, PyTorch, TensorFlow, Airflow, Databricks, Kafka, MLflow, Azure, Kubernetes, SQL Server." width="100%">
+
+<br>
+
+<img src="assets/headers/domains.svg" alt="Domains" width="100%">
+
+<img src="assets/domains.svg" alt="Domains: Healthcare (cancer risk models, LLM screening assistant, prior-authorization workflows, clinical document OCR, rare-disease diagnosis ranking); Retail and customer analytics (Customer 360 KPI classification and source-to-target mapping); Financial services and risk (Graph-RAG AML copilot, sanctions screening); Payments and fintech (Shopify payment-gateway integration, merchant onboarding SDKs); Quant (a growing focus: time-series modeling, ML for signals and risk); Manufacturing and IoT (predictive-maintenance agent); Enterprise data (SAP-to-Snowflake pipeline)." width="100%">
