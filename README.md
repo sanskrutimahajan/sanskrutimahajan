@@ -66,19 +66,23 @@
 
 <br>
 
-<img src="assets/headers/education.svg" alt="Education and certifications" width="100%">
+<img src="assets/headers/education.svg" alt="Education" width="100%">
 
-<img align="right" src="assets/dates/northeastern.svg" alt="2024 – Dec 2026"> **Northeastern University** | Boston, MA, United States
+<img align="right" src="assets/dates/northeastern.svg" alt="2024 – Dec 2026"> **Northeastern University** | Boston, MA, United States<br>
+Master of Science (M.S.) in Information Systems
 
-- Master of Science (M.S.) in Information Systems
+<img align="right" src="assets/dates/vjti.svg" alt="2020 – 2024"> **Veermata Jijabai Technological Institute (VJTI)** | Mumbai, India<br>
+Bachelor of Technology (B.Tech) in Computer Engineering
 
-<img align="right" src="assets/dates/vjti.svg" alt="2020 – 2024"> **Veermata Jijabai Technological Institute (VJTI)** | Mumbai, India
+<br>
 
-- Bachelor of Technology (B.Tech) in Computer Engineering
+<img src="assets/headers/certifications.svg" alt="Certifications" width="100%">
 
-<img align="right" src="assets/dates/udemy.svg" alt="Jun 2026"> **LLM Engineering: Master AI, Large Language Models & Agents** | Udemy
+<img align="right" src="assets/dates/udemy.svg" alt="Jun 2026"> **LLM Engineering: Master AI, Large Language Models &amp; Agents**<br>
+Udemy
 
-<img align="right" src="assets/dates/snowflake.svg" alt="Aug 2025"> **Ascent: Snowflake Platform Training** | Snowflake
+<img align="right" src="assets/dates/snowflake.svg" alt="Aug 2025"> **Ascent: Snowflake Platform Training**<br>
+Snowflake
 
 <br>
 
