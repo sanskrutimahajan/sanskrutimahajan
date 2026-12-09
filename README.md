@@ -2,13 +2,12 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sanskrutimahajan/"><img src="assets/contact/linkedin.svg" alt="LinkedIn: in/sanskrutimahajan" height="32"></a>&nbsp;
-  <a href="mailto:mahajansanskruti15@gmail.com"><img src="assets/contact/email.svg" alt="Email: mahajansanskruti15@gmail.com" height="32"></a>&nbsp;
+  <a href="mailto:mahajansanskruti15@gmail.com"><img src="assets/contact/email.svg" alt="Email: mahajansanskruti15@gmail.com" height="32"></a>
+</p>
+<p align="center">
+  <img src="assets/contact/citizen.svg" alt="U.S. citizen: no visa sponsorship needed" height="32">&nbsp;
   <img src="assets/contact/status.svg" alt="Open to full-time roles in AI/ML, data and cloud" height="32">
 </p>
-
-<p align="center"><img src="assets/stats.svg" alt="Highlights: 1st place intern capstone (Tredence); screening page load 5s to 200ms (StageZero Health); 134/134 SAR claims cite evidence (AML Investigation Copilot); 17/17 agent QA scenarios passed" width="100%"></p>
-
-<p align="center"><img src="assets/how-i-build.svg" alt="How I build: complex data, then validated models and rules, then an explained recommendation, and a human decides. Healthcare: cancer risk scores to screening guidance. Manufacturing: failure risk to maintenance action. Financial crime: alert to cited SAR draft." width="100%"></p>
 
 <br>
 
