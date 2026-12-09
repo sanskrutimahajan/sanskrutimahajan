@@ -86,7 +86,7 @@ Anthropic
 <img align="right" height="20" src="assets/dates/snowflake.svg" alt="Aug 2025"> **Ascent: Snowflake Platform Training**<br>
 Snowflake
 
-**Databricks Fundamentals**<br>
+<img align="right" height="20" src="assets/dates/databricks.svg" alt="May 2025"> **Databricks Fundamentals**<br>
 Databricks
 
 <br>
